@@ -34,4 +34,4 @@ Keep personal media in a private Kaggle dataset. Do not commit API keys, Kaggle 
 
 ## Third-party models and code
 
-See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), [`results/FINAL_REPORT.md`](results/FINAL_REPORT.md), and [`results/model_options_review.md`](results/model_options_review.md). A project-wide license has not been selected yet; see the notice before reusing this code.
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), [`results/FINAL_REPORT.md`](results/FINAL_REPORT.md) A project-wide license has not been selected yet; see the notice before reusing this code.
