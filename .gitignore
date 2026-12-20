@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Track A private inputs and generated media
+*.mp4
+*.wav
+*.m4a
+*.jpg
+*.jpeg
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+face.jpg
+my30s.*
+me.*
+q1.*
+q2.*
+out/
+work/
+ft_weights/
+notebooks/avatar_kaggle_run_*.ipynb
+EMAIL_UPDATE*.md
